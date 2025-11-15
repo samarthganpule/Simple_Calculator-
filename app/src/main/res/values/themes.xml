@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Calculator" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#1E1E1E</item>
+        <item name="colorPrimaryDark">#000000</item>
+        <item name="colorAccent">#FF9500</item>
+        <item name="android:statusBarColor">#1E1E1E</item>
+    </style>
+
+    <style name="CalculatorButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">80dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:background">@drawable/button_background</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="CalculatorButton.Operator">
+        <item name="android:background">@drawable/button_operator_background</item>
+    </style>
+
+    <style name="CalculatorButton.Function">
+        <item name="android:background">@drawable/button_function_background</item>
+    </style>
+
+    <style name="CalculatorButton.Equals">
+        <item name="android:background">@drawable/button_equals_background</item>
+    </style>
+</resources>
